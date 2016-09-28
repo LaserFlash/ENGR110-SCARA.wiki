@@ -1,0 +1,1 @@
+Insert explanation of the inverse kinematics equations here
